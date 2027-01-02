@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import '../services/auth_service.dart';
 import '../widgets/page_vide.dart';
 import 'accueil_page.dart'; // écran d'accueil
-
+import 'profil_page.dart'; // à ajouter avec les imports
 // StatefulWidget : l'onglet sélectionné change
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -23,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
     PageVide(titre: 'Marques', icone: Icons.sell),
     PageVide(titre: 'Favoris', icone: Icons.favorite),
     PageVide(titre: 'Panier', icone: Icons.shopping_cart),
-    PageVide(titre: 'Profil', icone: Icons.person),
+ProfilPage(),
   ];
 
   @override
