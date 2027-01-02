@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/auth_service.dart';
 import '../widgets/page_vide.dart';
+import 'accueil_page.dart'; // écran d'accueil
 
 // StatefulWidget : l'onglet sélectionné change
 class HomeScreen extends StatefulWidget {
@@ -18,7 +19,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   // Un écran par onglet, dans le même ordre
   final _pages = const [
-    PageVide(titre: 'Accueil', icone: Icons.home),
+    AccueilPage(),
     PageVide(titre: 'Marques', icone: Icons.sell),
     PageVide(titre: 'Favoris', icone: Icons.favorite),
     PageVide(titre: 'Panier', icone: Icons.shopping_cart),
