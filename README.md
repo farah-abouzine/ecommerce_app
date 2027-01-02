@@ -1,17 +1,32 @@
-# ecommerce_app
+# Application de parapharmacie
 
-A new Flutter project.
+Application e-commerce développée avec Flutter et Firebase
+(projet du module Flutter).
 
-## Getting Started
+## Fonctionnalités disponibles (semaine 1)
+- Inscription, connexion, déconnexion
+- Gestion du profil
+- Navigation à 5 onglets
+- Accueil avec filtres et badges de remise (données fictives)
 
-This project is a starting point for a Flutter application.
+## À venir
+- Catalogue dynamique, catégories et marques
+- Favoris, panier et commandes
+- Administration et localisation
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies
+Flutter, Dart, Firebase Authentication, Cloud Firestore, Git
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Lancer le projet
+```bash
+git clone https://github.com/farah-abouzine/ecommerce_app.git
+cd ecommerce_app
+flutter pub get
+flutter run -d edge
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Organisation du code
+- `lib/models` : structure des données
+- `lib/services` : communication avec Firebase
+- `lib/screens` : écrans
+- `lib/widgets` : composants réutilisables
